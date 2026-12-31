@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-Expert Seizure Annotation",
-  "description": "This dataset provides stereotactic EEG (sEEG) recordings of 78 seizures (44 spontaneous, 34 stimulation-induced) from 29 patients with drug-resistant epilepsy, recruited at the University of Pennsylvania and the Children's Hospital of Philadelphia. Three or five board-certified epileptologists independently annotated each seizure for onset time, onset channels, and channels seizing 10 seconds after onset, using a standardized protocol. The data are organized in BIDS and include electrode localizations, patient demographics, and clinical outcomes. They serve as a benchmark for validating automated seizure onset and spread detection against expert consensus.",
-  "methods_description": "Recordings were acquired with a Natus Quantum system at 512-2048 Hz using sEEG depth electrodes (Ad-Tech at HUP; PMT or DIXI Medical at CHOP). Stimulation-induced seizures used bipolar biphasic stimulation. Electrodes were localized by co-registering post-implant CT to pre-implant MRI and parcellating with the Desikan-Killiany atlas in FreeSurfer. Each seizure was annotated independently by multiple epileptologists for unequivocal electrographic onset time and channels.",
+  "description": "Stereotactic EEG recordings of 78 seizures (44 spontaneous, 34 stimulation-induced) from 29 patients with drug-resistant epilepsy, recorded at the University of Pennsylvania and Children's Hospital of Philadelphia. Three or five board-certified epileptologists independently annotated each seizure for onset time, onset channels, and channels seizing 10 seconds after onset, using a standardized protocol. The BIDS-formatted data include electrode localizations, patient demographics, and clinical outcomes. They serve as a benchmark for validating automated seizure onset and spread detection against expert consensus, and for comparing spontaneous and stimulation-induced seizure networks.",
+  "methods_description": "Recordings were made with a Natus Quantum system at 512-2048 Hz using sEEG depth electrodes (Ad-Tech at HUP; PMT or DIXI Medical at CHOP). Signals were referenced to a contact in presumed non-epileptogenic tissue. Stimulation-induced seizures used bipolar biphasic stimulation (HUP: 1 Hz, 3 mA; CHOP: 1-8 mA, 1-2 Hz). Electrodes were localized by co-registering post-implant CT to pre-implant MRI, with Desikan-Killiany parcellation in FreeSurfer.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,20 +67,23 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "seizure onset annotation"
+      "term": "Seizures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+    },
+    {
+      "term": "seizure annotation"
     },
     {
       "term": "electrical stimulation"
+    },
+    {
+      "term": "drug-resistant epilepsy"
     }
   ],
   "related_identifiers": [
@@ -158,7 +161,10 @@
       "award_number": "T32NS091008"
     },
     {
-      "funder_name": "The Burroughs Wellcome Fund"
+      "funder_name": "Burroughs Wellcome Fund"
+    },
+    {
+      "funder_name": "Small Lake Foundation"
     }
   ],
   "resource_type_general": "Dataset",
@@ -174,8 +180,7 @@
     ".jpg",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "3159c00cf36ba8a48f1ebbea8a4bab8cc9dc3c8ac23c03c7fc3e0846f2d697c0"
+  "source_hash": "0294056d5b41b697c7ea17444609c3812e6c50258ad10245fb0b24868eb541ec"
 }
